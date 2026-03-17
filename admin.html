@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - GoService</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-car"></i> GoService Admin
+        </div>
+        <nav>
+            <a href="index.html">View Site</a>
+            <a href="#" onclick="logout()">Logout</a>
+        </nav>
+    </header>
+
+    <div style="max-width: 800px; margin: 50px auto; padding: 0 5%;">
+        <div class="admin-header">
+            <h2>Manage Appointments</h2>
+            <button class="btn-primary" onclick="loadBookings()">
+                <i class="fa-solid fa-rotate-right"></i> Refresh
+            </button>
+        </div>
+        <ul id="list">
+            <li style="justify-content: center; color: var(--text-muted); padding: 40px;">
+                Click "Refresh" to load recent bookings.
+            </li>
+        </ul>
+    </div>
+
+    <footer style="text-align: center; padding: 20px; color: var(--text-muted);">&copy; GoService/Musthak</footer>
+
+    <script src="config.js"></script>
+    <script src="toast.js"></script>
+    <script src="admin.js?v=4"></script>
+
+</body>
+</html>

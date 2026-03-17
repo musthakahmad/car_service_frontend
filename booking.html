@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Service - GoService</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-car"></i> GoService
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="booking.html">Book Service</a>
+            <a href="admin-login.html">Admin</a>
+        </nav>
+        <div class="phone">
+            <i class="fa-solid fa-phone"></i> 9388893888
+        </div>
+    </header>
+
+    <div class="form-container">
+        <h2>Schedule an Appointment</h2>
+        <form id="bookingForm">
+            <input id="name" placeholder="Full Name" required>
+            <input type="email" id="email" placeholder="Email Address" required>
+            <input id="car" placeholder="Vehicle Make & Model (e.g. Honda Civic)" required>
+            <input type="date" id="date" required>
+            <button type="submit" class="btn-primary" style="margin-top: 20px; width: 100%;">Confirm Booking</button>
+        </form>
+    </div>
+
+    <footer style="text-align: center; padding: 20px; color: var(--text-muted);">&copy; GoService/Musthak</footer>
+
+    <script src="config.js"></script>
+    <script src="toast.js"></script>
+    <script src="booking.js"></script>
+
+</body>
+</html>

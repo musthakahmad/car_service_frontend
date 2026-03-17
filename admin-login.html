@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - GoService</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-car"></i> GoService Admin
+        </div>
+        <nav>
+            <a href="index.html">Back to Home</a>
+        </nav>
+    </header>
+
+    <div class="form-container">
+        <h2><i class="fa-solid fa-lock" style="color: var(--primary);"></i> Admin Access</h2>
+        <form id="loginForm">
+            <input id="username" placeholder="Username" required>
+            <input type="password" id="password" placeholder="Password" required>
+            <button type="submit" class="btn-primary" style="margin-top: 20px; width: 100%;">Login to Dashboard</button>
+        </form>
+    </div>
+
+    <footer style="text-align: center; padding: 20px; color: var(--text-muted);">&copy; GoService/Musthak</footer>
+
+    <script src="config.js"></script>
+    <script src="toast.js"></script>
+    <script src="login.js"></script>
+
+</body>
+</html>
